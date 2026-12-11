@@ -134,3 +134,44 @@
   <img width="100%" src="https://ghchart.rshah.org/8B5CF6/ayushman25169077-lang" alt="Annual Contribution Graph" />
 </p>
 
+<h2 align="center">🌐 Let's Connect & Create</h2>
+
+<p align="center">
+  <a href="www.linkedin.com/in/
+ayushman-upadhyaya-4b5488400
+Vanity URL name
+">
+    <img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="@ayushman25169077">
+    <img src="https://img.shields.io/badge/HackerRank-8B5CF6?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+  </a>
+  <a href="mailto:ayushmanu294@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-6B7280?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/ayushman25169077-lang">
+    <img src="https://img.shields.io/badge/GitHub-303030?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<hr/>
+
+<h3 align="center">✦ The Mindset Behind the Code ✦</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=A78BFA&center=true&vCenter=true&width=700&lines=Designing+Ideas.+Creating+Possibilities.;Turning+Code+into+Intelligence.;Beyond+Algorithms.+Building+Worlds."/>
+</p>
+
+<p align="center">
+  <b>Think Creatively. Build Intelligently. Innovate Endlessly.</b>
+</p>
+
+<p align="center">
+  <i>Every great innovation begins with curiosity.</i>
+</p>
+
+<p align="center">
+  ⭐ Explore my repositories and be part of the journey.
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:3B82F6,100:8B5CF6&height=150&section=footer"/>
