@@ -19,7 +19,77 @@
 - 🚀 Goal:Build a strong foundation in AI and Software Development while pursuing my passion for Game Development.
   
 - 📫 reach me at ----- ayushmanu294@gmail.com
-  
+
+
+<h2>🤖 AI and Software Development Journey</h2>
+
+<table align="center">
+  <tr>
+    <th>Learning Path</th>
+    <th>Progress</th>
+  </tr>
+  <tr>
+    <td>🐍 Python Programming</td>
+    <td><img src="https://img.shields.io/badge/Completed-8B5CF6?style=for-the-badge"/></td>
+  </tr>
+  <tr>
+    <td>💻 Software Development</td>
+    <td><img src="https://img.shields.io/badge/In_Progress-3B82F6?style=for-the-badge"/></td>
+  </tr>
+  <tr>
+    <td>🗄️ Database Management</td>
+    <td><img src="https://img.shields.io/badge/Upcoming-6B7280?style=for-the-badge"/></td>
+  </tr>
+  <tr>
+    <td>🧠 Machine Learning</td>
+    <td><img src="https://img.shields.io/badge/Upcoming-6B7280?style=for-the-badge"/></td>
+  </tr>
+  <tr>
+    <td>✨ Generative AI & LLMs</td>
+    <td><img src="https://img.shields.io/badge/Upcoming-6B7280?style=for-the-badge"/></td>
+  </tr>
+  <tr>
+    <td>🤖 AI Application Development</td>
+    <td><img src="https://img.shields.io/badge/Upcoming-6B7280?style=for-the-badge"/></td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Designing Ideas. Creating Possibilities.</i>
+</p>
+
+  <h2>🎮 Creative Tech — Beyond the Code</h2>
+
+<p align="center">
+  <i>Exploring the intersection of technology, creativity and interactive experiences.</i>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://cdn.simpleicons.org/blender/E87D0D" width="55"/><br/>
+      <b>Blender</b><br/>
+      <sub>3D Modelling</sub><br/><br/>
+      <img src="https://img.shields.io/badge/COMPLETED-8B5CF6?style=for-the-badge"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.simpleicons.org/unrealengine/FFFFFF" width="55"/><br/>
+      <b>Unreal Engine 5</b><br/>
+      <sub>Game Development</sub><br/><br/>
+      <img src="https://img.shields.io/badge/IN_PROGRESS-3B82F6?style=for-the-badge"/>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.simpleicons.org/unity/FFFFFF" width="55"/><br/>
+      <b>Unity</b><br/>
+      <sub>Game Development</sub><br/><br/>
+      <img src="https://img.shields.io/badge/UPCOMING-6B7280?style=for-the-badge"/>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Beyond algorithms, building worlds.</i>
+</p>
 <h2>CONTRIBUTION SNAKE🐍</h2>
 <div align="center">
   <img width="90%" src="https://raw.githubusercontent.com/ayushman25169077-lang/ayushman25169077-lang/output/snake-neon.svg" />
