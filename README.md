@@ -91,24 +91,39 @@
   <i>Beyond algorithms, building worlds.</i>
 </p>
 <h2>⚡ Languages & Technologies</h2>
-
 <h3>💻 Programming Skills</h3>
 <img src="https://skillicons.dev/icons?i=c,cpp,js,python&theme=dark" />
-
 <h3>🌐 Frontend Development</h3>
 <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
-
 <h3>🗄️ Databases</h3>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" />
-
 <h3>🎨 Software & 3D Modelling</h3>
 <img src="https://skillicons.dev/icons?i=blender&theme=dark" />
-
 <h3>🎮 Game Engines</h3>
 <img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" />
-
 <h3>🛠️ Other Tools</h3>
 <img src="https://skillicons.dev/icons?i=git&theme=dark" />
+
+<h2>📊 GitHub Analytics</h2>
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushman25169077-lang&theme=tokyonight" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayushman25169077-lang&theme=tokyonight" />
+</p>
+
+<h3 align="center">🔥 Contribution Streak</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ayushman25169077-lang&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=3B82F6" />
+</p>
+
+
+<h3 align="center">📈 Contribution Activity</h3>
+
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushman25169077-lang&theme=tokyonight" />
+</p>
+
+
 <h2>CONTRIBUTION SNAKE🐍</h2>
 <div align="center">
   <img width="90%" src="https://raw.githubusercontent.com/ayushman25169077-lang/ayushman25169077-lang/output/snake-neon.svg" />
