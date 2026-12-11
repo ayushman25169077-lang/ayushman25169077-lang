@@ -5,7 +5,21 @@
   <img src="https://komarev.com/ghpvc/?username=ayushman25169077-lang&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/ayushman25169077-lang?label=FOLLOWERS&style=for-the-badge&color=8B5CF6&labelColor=555555&logo=github" />
 </p>
+<hr></hr>
+<h2>✨ABOUT ME</h2>
 
+- 🎓 Computer Science & Engineering Undergraduate at AKGEC,Ghaziabad.
+
+- 🔭 Passionate About Game Development and AI Software Develpoment.
+  
+- 🌱Currenty Focusing on Unreal Engine,Blender,Python fundamentals.
+  
+- 💬 Have Knowledge in Python fundamentals, Blender, Unreal Engine 5 and Basic Game Development.
+  
+- 🚀 Goal:Build a strong foundation in AI and Software Development while pursuing my passion for Game Development.
+  
+- 📫 reach me at ----- ayushmanu294@gmail.com
+  
 <h2>CONTRIBUTION SNAKE🐍</h2>
 <div align="center">
   <img width="90%" src="https://raw.githubusercontent.com/ayushman25169077-lang/ayushman25169077-lang/output/snake-neon.svg" />
