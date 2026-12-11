@@ -128,4 +128,9 @@
 <div align="center">
   <img width="90%" src="https://raw.githubusercontent.com/ayushman25169077-lang/ayushman25169077-lang/output/snake-neon.svg" />
 </div>
+<h2>🗓️ Annual Contribution Overview</h2>
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/8B5CF6/ayushman25169077-lang" alt="Annual Contribution Graph" />
+</p>
 
